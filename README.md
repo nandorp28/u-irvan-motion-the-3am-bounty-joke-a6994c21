@@ -25,7 +25,7 @@ completed same-type final (The AI Agent Apology One-Liner, 25 Nov 2026,
 same judge) in both orders, using the brief's criteria in priority order.
 All three passed the criterion-1 gate (10W/0L — the refs are apologies,
 not 3am bounty jokes); on the criterion 2–5 quality sub-score the shipped
-line scored 7W/3L, beating candidate A (2W/8L, "$2 bounty, $41 token
+line scored 8W/2L, beating candidate A (2W/8L, "$2 bounty, $41 token
 bill") and candidate C (1W/9L, "competing against myself, mostly"), and
 won both head-to-heads. Full duel table in the submission record.
 
